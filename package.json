@@ -1,0 +1,18 @@
+{
+  "name": "repro-prefetch-loop",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "@types/node": "^26.2.0",
+    "@types/react": "^19.2.18",
+    "next": "^16.3.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

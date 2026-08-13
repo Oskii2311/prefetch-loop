@@ -1,0 +1,7 @@
+{
+  "/(shop)/categories/[[...slug]]/page": "/categories/[[...slug]]",
+  "/(shop)/products/[...slug]/page": "/products/[...slug]",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/page": "/"
+}
