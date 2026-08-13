@@ -1,7 +1,0 @@
-{
-  "/(shop)/categories/[[...slug]]/page": "app/(shop)/categories/[[...slug]]/page.js",
-  "/(shop)/products/[...slug]/page": "app/(shop)/products/[...slug]/page.js",
-  "/_global-error/page": "app/_global-error/page.js",
-  "/_not-found/page": "app/_not-found/page.js",
-  "/page": "app/page.js"
-}

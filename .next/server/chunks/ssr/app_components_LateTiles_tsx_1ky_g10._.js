@@ -1,3 +1,0 @@
-module.exports=[26080,a=>{"use strict";var b=a.i(87924),c=a.i(38246),d=a.i(72131);a.s(["LateTiles",0,function(){let[a,e]=(0,d.useState)(!1);return((0,d.useEffect)(()=>{let a=setTimeout(()=>e(!0),3e3);return()=>clearTimeout(a)},[]),a)?(0,b.jsx)("ul",{children:Array.from({length:12},(a,d)=>(0,b.jsx)("li",{children:(0,b.jsxs)(c.default,{href:`/products/retired-${d+1}`,children:["redirected product ",d+1]})},d))}):(0,b.jsx)("p",{children:"(redirected tiles appear in 3 s…)"})}])}];
-
-//# sourceMappingURL=app_components_LateTiles_tsx_1ky_g10._.js.map
